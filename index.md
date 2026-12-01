@@ -4,9 +4,10 @@
 **BOLD**
 # A heading
 ## Another heading??
-[A link to where?](https://google.com)
+[A link to where?](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 ![Image](https://ucsd-cse29.github.io/fa26-clone/assets/Aaron_Happy.png)
 > A blockquote :)
+
 * Item 1
 * Item 2
 * Item 3
@@ -19,3 +20,4 @@
 echo wait im in a program?
 echo no, you aren't duhh
 ```
+
